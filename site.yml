@@ -2,5 +2,6 @@
 - name: Deploy Web Application
   hosts: all
   become: yes
+  gather_facts: yes
   roles:
     - webapp
